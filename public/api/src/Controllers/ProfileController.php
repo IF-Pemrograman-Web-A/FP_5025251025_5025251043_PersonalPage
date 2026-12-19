@@ -23,8 +23,8 @@ final class ProfileController
     public static function show(Request $req, array $params): void
     {
         $user = self::findUser($params['slug']);
-        $preview = false;
-        $filter = "AND x.status = 'published'";
+        $preview = ($req->query['preview'] ?? '') === '1' && Session::userId() === (int) $user['id'];
+        $filter = $preview ? '' : "AND x.status = 'published'";
         $pdo = Database::pdo();
 
         $st = $pdo->prepare(
