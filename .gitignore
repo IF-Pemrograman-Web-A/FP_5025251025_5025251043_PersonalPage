@@ -1,0 +1,13 @@
+node_modules/
+.env
+frontend/.env
+public/api/.env
+
+public/uploads/*
+!public/uploads/.htaccess
+!public/uploads/index.html
+!public/uploads/seed-*
+
+.DS_Store
+*.log
+tests/e2e/screenshots/
