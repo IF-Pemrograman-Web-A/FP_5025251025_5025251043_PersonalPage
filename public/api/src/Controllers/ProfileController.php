@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace App\Controllers;
 
-use App\Core\{Database, HttpException, Request, Response};
+use App\Core\{Database, HttpException, Request, Response, Session};
 use App\Support\Format;
 
 final class ProfileController
