@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-use App\Controllers\{AuthController, ProfileController, MediaController};
+use App\Controllers\{AuthController, ProfileController, MediaController, SectionController, ProjectController};
 use App\Core\{Response, Router};
 
 return static function (Router $r): void {
@@ -17,4 +17,16 @@ return static function (Router $r): void {
     $r->add('GET', '/media', [MediaController::class, 'index'], true);
     $r->add('POST', '/media', [MediaController::class, 'store'], true);
     $r->add('DELETE', '/media/{id}', [MediaController::class, 'destroy'], true);
+
+    $r->add('GET', '/sections', [SectionController::class, 'index'], true);
+    $r->add('POST', '/sections', [SectionController::class, 'store'], true);
+    $r->add('GET', '/sections/{id}', [SectionController::class, 'show'], true);
+    $r->add('PUT', '/sections/{id}', [SectionController::class, 'update'], true);
+    $r->add('DELETE', '/sections/{id}', [SectionController::class, 'destroy'], true);
+
+    $r->add('GET', '/projects', [ProjectController::class, 'index'], true);
+    $r->add('POST', '/projects', [ProjectController::class, 'store'], true);
+    $r->add('GET', '/projects/{id}', [ProjectController::class, 'show'], true);
+    $r->add('PUT', '/projects/{id}', [ProjectController::class, 'update'], true);
+    $r->add('DELETE', '/projects/{id}', [ProjectController::class, 'destroy'], true);
 };
