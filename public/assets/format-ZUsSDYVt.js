@@ -1,0 +1,1 @@
+function e(e){if(!e)return``;let t=new Date(String(e).replace(` `,`T`));return Number.isNaN(t.getTime())?``:new Intl.DateTimeFormat(`id-ID`,{day:`numeric`,month:`short`,year:`numeric`}).format(t)}function t(e){return e<1024?`${e} B`:e<1048576?`${(e/1024).toFixed(0)} KB`:`${(e/1048576).toFixed(1)} MB`}export{e as n,t};

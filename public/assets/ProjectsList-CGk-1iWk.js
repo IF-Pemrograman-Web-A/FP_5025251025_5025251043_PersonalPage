@@ -1,0 +1,1 @@
+import{v as e,y as t}from"./index-BXWLeHdW.js";import{t as n}from"./ResourceList-Bka2E2Xy.js";var r=e();function i(){return(0,r.jsx)(n,{title:`Proyek portofolio`,noun:`proyek`,basePath:`/admin/projects`,load:t.projects.list,remove:t.projects.remove,previewPath:e=>`/u/${e.slug}/projects?preview=1`})}export{i as default};
