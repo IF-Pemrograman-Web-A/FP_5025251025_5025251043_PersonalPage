@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace App\Controllers;
 
 use App\Core\{Database, HttpException, Request, Response, Session};
-use App\Support\Format;
+use App\Support\{Format, Validator};
 
 final class ProfileController
 {
@@ -49,6 +49,20 @@ final class ProfileController
             'projects' => $projects,
             'preview' => $preview,
         ]);
+    }
+
+    public static function sendMessage(Request $req, array $params): void
+    {
+        $user = self::findUser($params['slug']);
+        $in = Validator::validate($req->input(), [
+            'name' => ['Nama', 'required|max:100'],
+            'email' => ['Email', 'required|email|max:150'],
+            'message' => ['Pesan', 'required|min:5|max:2000'],
+        ]);
+        $pdo = Database::pdo();
+        $pdo->prepare('INSERT INTO messages (user_id, name, email, message) VALUES (?, ?, ?, ?)')
+            ->execute([$user['id'], $in['name'], $in['email'], $in['message']]);
+        Response::json(['id' => (int) $pdo->lastInsertId()], 201);
     }
 
     private static function findUser(string $slug): array

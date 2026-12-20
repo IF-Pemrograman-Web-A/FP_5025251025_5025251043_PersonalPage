@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-use App\Controllers\{AuthController, ProfileController, MediaController, SectionController, ProjectController};
+use App\Controllers\{AuthController, ProfileController, MediaController, SectionController, ProjectController, DashboardController, MessageController};
 use App\Core\{Response, Router};
 
 return static function (Router $r): void {
@@ -9,6 +9,7 @@ return static function (Router $r): void {
 
     $r->add('GET', '/profiles', [ProfileController::class, 'index']);
     $r->add('GET', '/profiles/{slug}', [ProfileController::class, 'show']);
+    $r->add('POST', '/profiles/{slug}/messages', [ProfileController::class, 'sendMessage']);
 
     $r->add('POST', '/auth/login', [AuthController::class, 'login']);
     $r->add('GET', '/auth/me', [AuthController::class, 'me']);
@@ -29,4 +30,10 @@ return static function (Router $r): void {
     $r->add('GET', '/projects/{id}', [ProjectController::class, 'show'], true);
     $r->add('PUT', '/projects/{id}', [ProjectController::class, 'update'], true);
     $r->add('DELETE', '/projects/{id}', [ProjectController::class, 'destroy'], true);
+
+    $r->add('GET', '/dashboard', [DashboardController::class, 'index'], true);
+
+    $r->add('GET', '/messages', [MessageController::class, 'index'], true);
+    $r->add('PATCH', '/messages/{id}', [MessageController::class, 'update'], true);
+    $r->add('DELETE', '/messages/{id}', [MessageController::class, 'destroy'], true);
 };
