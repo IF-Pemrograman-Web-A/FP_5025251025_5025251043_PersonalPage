@@ -256,3 +256,7 @@ E2E_BASE_URL=http://localhost/FP_5025251025_5025251043_PersonalPage/public/ node
 - Markdown dirender tanpa HTML mentah (react-markdown), tautan eksternal memakai `rel="noopener noreferrer"`.
 - Upload divalidasi isi filenya, bukan hanya ekstensi. Folder `uploads/` menolak eksekusi skrip. `api/src/` dan `.env` ditolak lewat `.htaccess`.
 - Cookie sesi `HttpOnly`, `SameSite=Lax`, dan `Secure` saat HTTPS. Request pengubah data wajib membawa header `X-Requested-With`.
+
+## Penggunaan AI
+
+Rincian bagian yang dibantu AI beserta prompt-nya ada di [`docs/LAPORAN_PENGGUNAAN_AI.md`](docs/LAPORAN_PENGGUNAAN_AI.md).
