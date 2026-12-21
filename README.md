@@ -11,8 +11,8 @@ Aplikasi dua halaman profil pribadi dalam satu aplikasi. Pengunjung memilih prof
 ## Output
 | | |
 |--|--|
-| **URL Production** |  |
-| **Video demo** |  |
+| **URL Production** | https://personal-page.great-site.net/ |
+| **Video demo** | https://drive.google.com/file/d/1RNjKTAmQD4HqYLvJaJ6HWC9u85gVu9i3/view?usp=sharing |
 | **Akun demo** | `orang-a` / `OrangA#2026` dan `orang-b` / `OrangB#2026` |
 
 ## Fitur
