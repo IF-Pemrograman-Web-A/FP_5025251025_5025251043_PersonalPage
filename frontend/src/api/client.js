@@ -30,7 +30,7 @@ export function buildUrl(path, params, { base = DEFAULT_BASE, style = DEFAULT_ST
 
 export async function request(method, path, { body, params, form } = {}) {
   const headers = { Accept: 'application/json', 'X-Requested-With': 'XMLHttpRequest' }
-  const init = { method, headers, credentials: 'same-origin' }
+  const init = { method, headers, credentials: 'include' }
   if (form) init.body = form
   else if (body !== undefined) {
     headers['Content-Type'] = 'application/json'

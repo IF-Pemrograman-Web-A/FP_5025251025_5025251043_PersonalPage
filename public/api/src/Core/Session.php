@@ -15,7 +15,7 @@ final class Session
         $secure = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off')
             || ($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https';
         session_name(self::NAME);
-        session_set_cookie_params(['path' => '/', 'httponly' => true, 'secure' => $secure, 'samesite' => 'Lax']);
+        session_set_cookie_params(['path' => '/', 'httponly' => true, 'secure' => $secure, 'samesite' => 'None']);
         session_start();
     }
 
@@ -41,7 +41,7 @@ final class Session
         $_SESSION = [];
         if (ini_get('session.use_cookies')) {
             $p = session_get_cookie_params();
-            setcookie(self::NAME, '', ['expires' => time() - 3600, 'path' => $p['path'], 'secure' => $p['secure'], 'httponly' => true, 'samesite' => 'Lax']);
+            setcookie(self::NAME, '', ['expires' => time() - 3600, 'path' => $p['path'], 'secure' => $p['secure'], 'httponly' => true, 'samesite' => 'None']);
         }
         session_destroy();
     }
