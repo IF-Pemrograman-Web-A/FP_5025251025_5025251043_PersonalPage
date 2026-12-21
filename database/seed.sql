@@ -1,6 +1,6 @@
 INSERT INTO users (id, username, slug, display_name, headline, password_hash) VALUES
-(1, 'orang-a', 'orang-a', 'Orang A', 'Mahasiswa Teknik Informatika, suka merancang antarmuka', '$2y$10$hv4ZXPm1VoRPvDzKmSX7we8kn5YNJijtcat9Vgex9bZunL4NJeT3y'),
-(2, 'orang-b', 'orang-b', 'Orang B', 'Mahasiswa Teknik Informatika, suka membangun API dan data', '$2y$10$AaBPoEtxL/PK6MhlgRnNj.EOFrDT49Ik5y.CF3/.aVBsNXiDGkfKa');
+(1, 'orang-a', 'orang-a', 'Tri Zuyyina', 'Mahasiswa Teknik Informatika, suka merancang antarmuka', '$2y$10$hv4ZXPm1VoRPvDzKmSX7we8kn5YNJijtcat9Vgex9bZunL4NJeT3y'),
+(2, 'orang-b', 'orang-b', 'Elba Galuh', 'Mahasiswa Teknik Informatika, suka membangun API dan data', '$2y$10$AaBPoEtxL/PK6MhlgRnNj.EOFrDT49Ik5y.CF3/.aVBsNXiDGkfKa');
 
 INSERT INTO media (id, user_id, filename, original_name, mime_type, size_bytes) VALUES
 (1, 1, 'seed-avatar-a.png', 'avatar-a.png', 'image/png', 13501),
@@ -10,7 +10,7 @@ INSERT INTO media (id, user_id, filename, original_name, mime_type, size_bytes) 
 
 INSERT INTO sections (user_id, slug, title, content, image_id, sort_order, status) VALUES
 (1, 'about', 'Tentang saya',
-'Halo, saya **Orang A**. Saya mahasiswa Teknik Informatika yang senang merancang antarmuka yang rapi, cepat, dan mudah dipakai siapa saja.
+'Halo, saya **Tri Zuyyina**. Saya mahasiswa Teknik Informatika yang senang merancang antarmuka yang rapi, cepat, dan mudah dipakai siapa saja.
 
 Saya suka mengubah ide di kertas menjadi halaman web yang benar-benar berjalan. Saat ini saya sedang mendalami React dan aksesibilitas web.', 1, 1, 'published'),
 (1, 'experience', 'Pengalaman',
@@ -29,7 +29,7 @@ Saya suka mengubah ide di kertas menjadi halaman web yang benar-benar berjalan. 
 'Draft: menggambar sketsa antarmuka dan bersepeda sore hari. *Bagian ini belum dipublikasikan.*', NULL, 5, 'draft'),
 
 (2, 'about', 'Tentang saya',
-'Halo, saya **Orang B**. Saya mahasiswa Teknik Informatika yang tertarik pada backend, basis data, dan cara membuat API yang mudah dipakai.
+'Halo, saya **Elba Galuh**. Saya mahasiswa Teknik Informatika yang tertarik pada backend, basis data, dan cara membuat API yang mudah dipakai.
 
 Saya senang merapikan data yang berantakan menjadi layanan yang andal. Saat ini saya belajar tentang pengujian otomatis dan deployment.', 2, 1, 'published'),
 (2, 'experience', 'Pengalaman',
