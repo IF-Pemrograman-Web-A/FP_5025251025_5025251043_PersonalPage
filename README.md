@@ -260,3 +260,7 @@ E2E_BASE_URL=http://localhost/FP_5025251025_5025251043_PersonalPage/public/ node
 ## Penggunaan AI
 
 Rincian bagian yang dibantu AI beserta prompt-nya ada di [`docs/LAPORAN_PENGGUNAAN_AI.md`](docs/LAPORAN_PENGGUNAAN_AI.md).
+
+## Laporan Akhir
+
+Dokumentasi lengkap perancangan, arsitektur, implementasi, dan hasil pengujian project tersedia di [`docs/Laporan.pdf`](docs/Laporan.pdf).
